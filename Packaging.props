@@ -1,0 +1,11 @@
+<Project>
+    <PropertyGroup>
+        <Authors>Sean Ho</Authors>
+        <PackageProjectUrl>https://github.com/seanhocode/SeanTool.CSharp</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/seanhocode/SeanTool.CSharp.git</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <!-- 多目標框架專案在 dotnet pack 時，若同時啟用 GeneratePackageOnBuild 會於內層建置提前打包而找不到其他 TFM 輸出(NU5026)
+             dotnet pack 會傳入 _IsPacking=true，此時交由 Pack 目標處理即可 -->
+        <GeneratePackageOnBuild Condition="'$(_IsPacking)' != 'true'">true</GeneratePackageOnBuild>
+    </PropertyGroup>
+</Project>
