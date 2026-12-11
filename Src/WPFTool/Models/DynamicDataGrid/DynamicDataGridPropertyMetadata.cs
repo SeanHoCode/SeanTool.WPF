@@ -1,6 +1,6 @@
-﻿using SeanTool.CSharp.WPFTool;
+﻿using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public sealed class DynamicDataGridPropertyMetadata
     {

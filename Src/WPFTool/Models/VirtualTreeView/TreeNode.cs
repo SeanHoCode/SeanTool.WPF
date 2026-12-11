@@ -1,6 +1,6 @@
 ﻿using System.Collections.ObjectModel;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// 樹的節點

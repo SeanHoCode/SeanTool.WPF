@@ -15,7 +15,7 @@
 <Window
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:wpftool="clr-namespace:SeanTool.CSharp.WPFTool;assembly=WPFTool">
+    xmlns:wpftool="clr-namespace:SeanTool.WPF;assembly=WPFTool">
 ```
 
 ### 共用使用注意事項

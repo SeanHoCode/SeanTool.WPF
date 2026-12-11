@@ -1,9 +1,9 @@
 ﻿using System.ComponentModel;
-using SeanTool.CSharp.WPFTool;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
+using SeanTool.WPF;
 using Test.Data.Models;
 
-namespace SeanTool.CSharp.WPFTool.Test.Models
+namespace SeanTool.WPF.Test.Models
 {
     public class Person : PersonBase
     {

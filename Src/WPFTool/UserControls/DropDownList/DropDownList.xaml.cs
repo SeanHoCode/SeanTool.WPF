@@ -8,9 +8,9 @@ using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Input;
 using System.Windows.Threading;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// 支援搜尋、單選/多選的下拉清單控制項。

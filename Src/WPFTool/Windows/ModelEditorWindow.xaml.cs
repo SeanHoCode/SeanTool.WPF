@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// EditorModelWindow.xaml 的互動邏輯

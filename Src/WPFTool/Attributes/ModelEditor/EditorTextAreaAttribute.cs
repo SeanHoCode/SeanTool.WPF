@@ -1,4 +1,4 @@
-﻿namespace SeanTool.CSharp.WPFTool
+﻿namespace SeanTool.WPF
 {
     // 標記字串屬性要用可垂直展開的多行 TextBox 呈現
     [AttributeUsage(AttributeTargets.Property)]

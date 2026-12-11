@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// Interaction logic for App.xaml

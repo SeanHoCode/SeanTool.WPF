@@ -1,9 +1,9 @@
 ﻿using System.Collections;
 using System.ComponentModel;
 using System.Globalization;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// 篩選器

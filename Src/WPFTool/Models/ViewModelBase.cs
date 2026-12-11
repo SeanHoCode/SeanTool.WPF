@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
 using System.Runtime.CompilerServices;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public class ViewModelBase : INotifyPropertyChanged
     {

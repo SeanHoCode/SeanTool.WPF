@@ -1,8 +1,8 @@
-﻿<UserControl x:Class="SeanTool.CSharp.WPFTool.DropDownList"
+﻿<UserControl x:Class="SeanTool.WPF.DropDownList"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:SeanTool.CSharp.WPFTool"
-             xmlns:model="clr-namespace:SeanTool.CSharp.WPFTool"
+             xmlns:local="clr-namespace:SeanTool.WPF"
+             xmlns:model="clr-namespace:SeanTool.WPF"
              MinWidth="160"
              UseLayoutRounding="True"
              SnapsToDevicePixels="True">

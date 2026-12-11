@@ -1,7 +1,7 @@
-﻿using SeanTool.CSharp.WPFTool;
+﻿using SeanTool.WPF;
 using System.Collections.Generic;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// 篩選條件

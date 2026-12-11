@@ -1,8 +1,8 @@
 ﻿using System.Collections.ObjectModel;
 using System.Windows;
-using SeanTool.CSharp.WPFTool.Test.Models;
+using SeanTool.WPF.Test.Models;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     public partial class TreeViewTestWindow : Window
     {

@@ -1,7 +1,7 @@
 ﻿using System.Data;
 using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// ModelEditorViewModel 單元測試集合

@@ -1,5 +1,5 @@
 ﻿
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     // 用來標記字串屬性是「檔案選取」還是「資料夾選取」
     [AttributeUsage(AttributeTargets.Property)]

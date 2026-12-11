@@ -1,8 +1,8 @@
 ﻿using System.Globalization;
 using System.Windows.Data;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public class CheckTypeConverter : IValueConverter
     {

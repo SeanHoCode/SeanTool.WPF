@@ -1,6 +1,6 @@
 ﻿using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// TreeNodeViewModel 逐節點勾選開關(IsCheckEnabled)單元測試集合

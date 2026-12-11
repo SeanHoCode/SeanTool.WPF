@@ -1,9 +1,9 @@
 ﻿using System.ComponentModel;
 using System.Windows;
 using System.Windows.Controls;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// ModelEditorView.xaml 的互動邏輯

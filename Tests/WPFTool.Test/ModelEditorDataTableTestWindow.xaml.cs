@@ -1,7 +1,7 @@
 ﻿using System.Data;
 using System.Windows;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// ModelEditorDataTableTestWindow.xaml 的互動邏輯

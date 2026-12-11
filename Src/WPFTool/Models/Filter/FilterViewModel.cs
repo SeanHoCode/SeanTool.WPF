@@ -1,7 +1,7 @@
 ﻿using System.Windows.Input;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// 篩選條件 ViewModel

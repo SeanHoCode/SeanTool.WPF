@@ -5,7 +5,7 @@ using System.Windows.Controls;
 using System.Windows.Media;
 using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// TreeFilterQuery / VirtualTreeView 單元測試集合

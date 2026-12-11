@@ -5,9 +5,9 @@ using System.ComponentModel;
 using System.Linq;
 using System.Reflection;
 using System.Windows.Controls;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// DropDownList 的核心邏輯：包裝來源項目、以既有的 FilterCondition/FilterQuery 依 DisplayText 搜尋，

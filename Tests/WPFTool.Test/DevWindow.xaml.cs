@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     public partial class DevWindow : Window
     {

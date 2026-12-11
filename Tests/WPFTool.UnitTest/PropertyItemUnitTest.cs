@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
 using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// PropertyItem 單元測試集合

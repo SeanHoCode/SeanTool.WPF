@@ -1,4 +1,4 @@
-﻿namespace SeanTool.CSharp.WPFTool
+﻿namespace SeanTool.WPF
 {
     /// <summary>
     /// 樹狀資料篩選器

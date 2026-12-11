@@ -1,4 +1,4 @@
-﻿namespace SeanTool.CSharp.WPFTool
+﻿namespace SeanTool.WPF
 {
     public enum PathType
     {

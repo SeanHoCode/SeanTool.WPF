@@ -1,6 +1,6 @@
 ﻿using System.Windows.Controls;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public class DynamicDataGridActionDefinition
     {

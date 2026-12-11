@@ -1,7 +1,7 @@
 ﻿using System.Windows.Controls;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public class DynamicDataGridColumnDefinition
     {

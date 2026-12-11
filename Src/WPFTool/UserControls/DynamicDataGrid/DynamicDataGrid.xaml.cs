@@ -6,7 +6,7 @@ using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Data;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public partial class DynamicDataGrid : UserControl
     {

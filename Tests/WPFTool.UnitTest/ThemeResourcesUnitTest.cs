@@ -3,7 +3,7 @@ using System.Windows;
 using System.Windows.Controls;
 using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// 佈景主題資源單元測試集合

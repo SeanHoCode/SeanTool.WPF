@@ -1,4 +1,4 @@
-﻿namespace SeanTool.CSharp.WPFTool
+﻿namespace SeanTool.WPF
 {
     /// <summary>
     /// DropDownList 內部使用的項目包裝，提供搜尋用的 DisplayText 與選取狀態。

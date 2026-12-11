@@ -2,7 +2,7 @@
 using System.Windows;
 using System.Windows.Controls;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public partial class DateTimePicker : UserControl
     {

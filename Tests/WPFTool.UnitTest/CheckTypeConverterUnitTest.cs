@@ -1,6 +1,6 @@
 ﻿using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// CheckTypeConverter 單元測試集合

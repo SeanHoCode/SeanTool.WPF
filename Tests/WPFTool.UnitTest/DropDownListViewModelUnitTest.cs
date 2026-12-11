@@ -2,7 +2,7 @@
 using System.Windows.Controls;
 using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// DropDownList 核心邏輯單元測試

@@ -1,9 +1,9 @@
 ﻿using System.Collections;
 using System.Collections.ObjectModel;
 using System.Reflection;
-using SeanTool.CSharp.WPFTool;
+using SeanTool.WPF;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public class PropertyItem : ViewModelBase
     {

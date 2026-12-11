@@ -1,6 +1,6 @@
 ﻿using System.Windows.Input;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     public class RelayCommand<T> : ICommand
     {

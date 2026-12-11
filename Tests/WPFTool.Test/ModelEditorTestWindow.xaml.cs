@@ -1,7 +1,7 @@
 ﻿using System.Windows;
-using SeanTool.CSharp.WPFTool.Test.Models;
+using SeanTool.WPF.Test.Models;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// ModelEditorTestWindow.xaml 的互動邏輯

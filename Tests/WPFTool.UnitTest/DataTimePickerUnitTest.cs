@@ -1,6 +1,6 @@
 ﻿using Xunit;
 
-namespace SeanTool.CSharp.WPFTool.Test
+namespace SeanTool.WPF.Test
 {
     /// <summary>
     /// DateTimePicker 的靜態時間字串解析工具方法(TryParseTime)單元測試集合

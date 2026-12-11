@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel;
 
-namespace SeanTool.CSharp.WPFTool
+namespace SeanTool.WPF
 {
     /// <summary>
     /// 共用欄位分析器
